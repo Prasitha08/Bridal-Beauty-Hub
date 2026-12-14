@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "3536805310",
+    "project_id": "bridal-beauty-hub",
+    "storage_bucket": "bridal-beauty-hub.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3536805310:android:6bee7b8b4b612c69712def",
+        "android_client_info": {
+          "package_name": "com.example.bridal_beauty_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTVzgx9JSeQlJkTRkPnTrE1pg4rkgA2nE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
